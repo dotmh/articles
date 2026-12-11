@@ -25,29 +25,20 @@ First, I installed Neovim everywhere I write code. When I learn a new tool, I wa
 
 Since then, I've added some custom configuration, and you can find my [forked configuration](https://github.com/dotmh/kickstart.nvim). This was mainly to support the languages that I work in, such as
 
-*   Enabling TypeScript LSP
-    
-*   Enabling Go LSP
-    
-*   Enabling Clangd LSP
-    
-*   Adding OnmiSharp for .NET LSP
-    
+- Enabling TypeScript LSP
+- Enabling Go LSP
+- Enabling Clangd LSP
+- Adding OnmiSharp for .NET LSP
 
 As well as adding an [explorer bar](https://github.com/nvim-neo-tree/neo-tree.nvim) on the side, similar to Visual Studio Code. I added this mostly because I find it really useful when I am looking at unfamiliar projects, including projects I haven't been in for a while.
 
 Since then, I've added further configurations to make my workflow easier.
 
-*   In normal mode, use relative line numbers; in insert mode, use absolute line numbers, which makes commands like yank and delete easier.
-    
-*   Turn spell check on by default for Markdown files
-    
-*   Add [Wakatime](https://wakatime.com/)
-    
-*   Small change in behaviour around making cuts
-    
-*   Copy easier to use
-    
+- In normal mode, use relative line numbers; in insert mode, use absolute line numbers, which makes commands like yank and delete easier.
+- Turn spell check on by default for Markdown files
+- Add [Wakatime](https://wakatime.com/)
+- Small change in behaviour around making cuts
+- Copy easier to use
 
 I then started doing real work in Neovim: writing code, making updates, starting a new project, updating configuration files, and whatever other text-based tasks I was doing.
 
